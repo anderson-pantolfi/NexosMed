@@ -1,0 +1,16 @@
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\bin\Debug\net10.0\NexosMed.exe
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\bin\Debug\net10.0\NexosMed.deps.json
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\bin\Debug\net10.0\NexosMed.runtimeconfig.json
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\bin\Debug\net10.0\NexosMed.runtimeconfig.dev.json
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\bin\Debug\net10.0\NexosMed.dll
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\bin\Debug\net10.0\NexosMed.pdb
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.GeneratedMSBuildEditorConfig.editorconfig
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.AssemblyInfoInputs.cache
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.AssemblyInfo.cs
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.csproj.CoreCompileInputs.cache
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.dll
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\refint\NexosMed.dll
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.pdb
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.genruntimeconfig.cache
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\ref\NexosMed.dll
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.csproj.Up2Date

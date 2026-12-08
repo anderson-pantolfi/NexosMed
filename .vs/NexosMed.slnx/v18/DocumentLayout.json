@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|e:\\estudo\\programa\u00E7\u00E3o\\poo em c#\\nexosmed\\models\\consulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|solutionrelative:models\\consulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|e:\\estudo\\programa\u00E7\u00E3o\\poo em c#\\nexosmed\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|solutionrelative:models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|e:\\estudo\\programa\u00E7\u00E3o\\poo em c#\\nexosmed\\models\\inquirystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|solutionrelative:models\\inquirystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|e:\\estudo\\programa\u00E7\u00E3o\\poo em c#\\nexosmed\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F567F534-069E-B644-4932-0B32D2C56110}|NexosMed.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T02:00:56.745Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InquiryStatus.cs",
+              "DocumentMoniker": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Models\\InquiryStatus.cs",
+              "RelativeDocumentMoniker": "Models\\InquiryStatus.cs",
+              "ToolTip": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Models\\InquiryStatus.cs",
+              "RelativeToolTip": "Models\\InquiryStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:24:01.664Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Models\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "Models\\MedicalRecord.cs",
+              "ToolTip": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Models\\MedicalRecord.cs",
+              "RelativeToolTip": "Models\\MedicalRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:14:47.609Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Consulta.cs",
+              "DocumentMoniker": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Models\\Consulta.cs",
+              "RelativeDocumentMoniker": "Models\\Consulta.cs",
+              "ToolTip": "E:\\estudo\\PROGRAMA\u00C7\u00C3O\\poo em c#\\NexosMed\\Models\\Consulta.cs",
+              "RelativeToolTip": "Models\\Consulta.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:11:32.922Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
