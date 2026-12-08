@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NexosMed")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02c14ad987a6306d2a98d279b14f3a439f579a35")]
 [assembly: System.Reflection.AssemblyProductAttribute("NexosMed")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NexosMed")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

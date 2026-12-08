@@ -14,3 +14,4 @@ E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.pdb
 E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.genruntimeconfig.cache
 E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\ref\NexosMed.dll
 E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.csproj.Up2Date
+E:\estudo\PROGRAMAÇÃO\poo em c#\NexosMed\obj\Debug\net10.0\NexosMed.sourcelink.json

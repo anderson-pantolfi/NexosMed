@@ -1,4 +1,4 @@
-﻿using NexosMed.Method;
+﻿using NexosMed.Models;
 using System;
 
 namespace NexosMed.Models

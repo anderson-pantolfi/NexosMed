@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace NexosMed.Method
+namespace NexosMed.Models
 {
     public enum TypePlan
     {
